@@ -5,7 +5,7 @@
 
 ## GitHub 公开仓（tanbopiao 名下）
 
-公开仓 500+ 个（含道统命名保留仓与轻量化算子仓），完整列表见 [github.com/tanbopiao](https://github.com/tanbopiao)。代表作：
+公开仓 566 个（含道统命名保留仓与轻量化算子仓），完整列表见 [github.com/tanbopiao](https://github.com/tanbopiao)。代表作：
 
 | 名称 | 类型 | 链接 | 用途 |
 | --- | --- | --- | --- |
