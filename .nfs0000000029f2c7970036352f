@@ -47,6 +47,14 @@ echo "    -> 优先接内核派活（总线待认领项）；无派活按台账�
 echo "    -> 动手前按需查阅元法则（索引见 laws/LAW-INDEX.md）"
 rule
 
+step "4a" "查台账总目定位事实源（ledgers/LEDGER-INDEX.md）"
+echo "    -> 下结论先查账：每类台账的唯一事实源、同步方式、更新责任"
+rule
+
+step "4b" "查资产索引了解体系家底（assets/ASSET-INDEX.md）"
+echo "    -> 公开仓、官网、MCP 服务、PyPI 包、文章阵地一览"
+rule
+
 step "5/5" "收尾三件套"
 echo "    -> 成果归档 -> 记忆笔记 -> 记忆推送 -> 向总线报账"
 rule

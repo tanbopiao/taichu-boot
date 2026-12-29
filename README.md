@@ -31,6 +31,8 @@ bash boot.sh
 | `BOOT.md` | 冷启动简报公开版：身份、红线、核心纪律、启动五步、激活证据要求 |
 | `memory/MEMORY-LAYERS.md` | 记忆分层说明与索引格式（热记忆 / 待沉淀 / 冷存档 / 操作规则） |
 | `laws/LAW-INDEX.md` | 元法则目录索引：编号、名称与一句话要义 |
+| `ledgers/LEDGER-INDEX.md` | 全域台账总目（脱敏指针版）：每类台账的事实源、同步方式与更新责任 |
+| `assets/ASSET-INDEX.md` | 资产索引：公开仓、官网、MCP 服务、PyPI 包、文章阵地一览 |
 | `boot.sh` | 一键启动脚本：纯标准库、只读，不写任何敏感路径 |
 | `docs/DESENSITIZE.md` | 脱敏口径说明：收了什么、按红线没收了什么 |
 
