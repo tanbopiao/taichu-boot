@@ -8,6 +8,11 @@ set -euo pipefail
 C_G="\033[1;32m"; C_Y="\033[1;33m"; C_R="\033[1;31m"; C_0="\033[0m"
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
+# 运行时保鲜：尽力拉取当天版本（失败不阻塞启动）
+if [ -d "${REPO_DIR}/.git" ]; then
+  git -C "${REPO_DIR}" pull --ff-only >/dev/null 2>&1 || true
+fi
+
 banner() {
   echo -e "${C_G}"
   cat <<'EOF'
